@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Porsche</title>
+  <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="cover.css" rel="stylesheet">
+  <style>
+    .cover-container { max-width: 42em; }
+    .car { background: rgba(0,0,0,.65); border: 1px solid rgba(255,255,255,.2); border-radius: .5rem; overflow: hidden; }
+    .car img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; background: #343a40; }
+  </style>
+</head>
+<body class="d-flex min-vh-100 text-center text-bg-dark">
+  <div class="cover-container d-flex w-100 p-3 mx-auto flex-column">
+    <header class="mb-auto">
+      <div>
+        <h3 class="float-md-start mb-0">Porsche</h3>
+        <nav class="nav nav-masthead justify-content-center float-md-end">
+          <a class="nav-link fw-bold py-1 px-0" href="home.html">Home</a>
+          <a class="nav-link fw-bold py-1 px-0" href="features.html">Features</a>
+          <a class="nav-link fw-bold py-1 px-0 active" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main class="px-3 py-5">
+      <h1>Get in touch.</h1>
+      <p class="lead">Ask about a model or a test drive.</p>
+      <form class="text-start mx-auto" style="max-width:28rem" action="mailto:you@example.com" method="post" enctype="text/plain">
+        <label class="form-label" for="name">Name</label>
+        <input class="form-control mb-3" id="name" name="name" required>
+        <label class="form-label" for="email">Email</label>
+        <input class="form-control mb-3" type="email" id="email" name="email" required>
+        <label class="form-label" for="msg">Message</label>
+        <textarea class="form-control mb-3" id="msg" name="message" rows="4" required></textarea>
+        <button class="btn btn-light fw-bold w-100" type="submit">Send message</button>
+      </form>
+    </main>
+    <footer class="mt-auto text-white-50">
+      <p>Cover template for <a href="https://getbootstrap.com/" class="text-white">Bootstrap</a>, by <a href="https://x.com/mdo" class="text-white">@mdo</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>
